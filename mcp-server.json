@@ -1,0 +1,68 @@
+{
+  "name": "google-workspace-mcp-server",
+  "description": "Google Workspace MCP Server — access Gmail, Drive, Calendar, Sheets, and Docs via MCP",
+  "version": "1.0.0",
+  "transport": "streamable-http",
+  "endpoint": "/mcp",
+  "capabilities": {
+    "tools": true,
+    "resources": true,
+    "prompts": false
+  },
+  "tools": [
+    "gmail_list_messages",
+    "gmail_get_message",
+    "gmail_send_message",
+    "gmail_search",
+    "gmail_create_draft",
+    "gmail_send_draft",
+    "gmail_delete_message",
+    "drive_list_files",
+    "drive_get_file",
+    "drive_create_file",
+    "drive_upload_file",
+    "drive_delete_file",
+    "drive_search",
+    "drive_share_file",
+    "calendar_list_events",
+    "calendar_create_event",
+    "calendar_update_event",
+    "calendar_delete_event",
+    "calendar_list_calendars",
+    "sheets_get_values",
+    "sheets_update_values",
+    "sheets_create_spreadsheet",
+    "sheets_add_sheet",
+    "sheets_batch_update",
+    "docs_get_document",
+    "docs_create_document",
+    "docs_update_document",
+    "docs_batch_update"
+  ],
+  "resources": [
+    "gmail://messages",
+    "drive://files",
+    "calendar://events",
+    "sheets://spreadsheets",
+    "docs://documents"
+  ],
+  "author": "Google Workspace MCP Server",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/google-workspace-mcp-server"
+  },
+  "requirements": {
+    "environment": [
+      "GOOGLE_WORKSPACE_CLI_TOKEN",
+      "GOOGLE_WORKSPACE_CLI_CREDENTIALS_FILE"
+    ],
+    "apis": [
+      "Gmail API",
+      "Google Drive API",
+      "Google Calendar API",
+      "Google Sheets API",
+      "Google Docs API"
+    ]
+  }
+}
